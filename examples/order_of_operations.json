@@ -1,0 +1,97 @@
+{
+  "brand": {
+    "name": "Math",
+    "accent_name": "Without Fear",
+    "icon": "x^2",
+    "tagline": "Step by step, no rush"
+  },
+  "label": "Lesson 1",
+  "title": "Order of operations with real numbers",
+  "short": "Order of operations",
+  "board_labels": {
+    "problem": "PROBLEM",
+    "rule": "RULE",
+    "step": "Step",
+    "result": "RESULT",
+    "note": "WATCH OUT!"
+  },
+  "end_text": {
+    "thanks": "Thanks for watching!",
+    "subscribe": "SUBSCRIBE",
+    "next": "NEXT VIDEO"
+  },
+  "problem": "12-3\\cdot(4-6)+8\\div 2",
+  "rules": [
+    "Order of operations:",
+    "1. Parentheses",
+    "2. Powers and roots",
+    "3. × and ÷ (left to right)",
+    "4. + and −"
+  ],
+  "steps": [
+    {
+      "label": "Solve the parentheses",
+      "lines": [
+        "4-6=-2",
+        "12-3\\cdot(-2)+8\\div 2"
+      ]
+    },
+    {
+      "label": "Multiply and divide",
+      "lines": [
+        "3\\cdot(-2)=-6\\quad 8\\div 2=4",
+        "12-(-6)+4"
+      ]
+    },
+    {
+      "label": "Careful with the signs",
+      "lines": [
+        "-(-6)=+6",
+        "12+6+4"
+      ]
+    },
+    {
+      "label": "Add",
+      "lines": [
+        "12+6+4=22"
+      ]
+    }
+  ],
+  "result": "22",
+  "result_note": "Common mistake: adding before multiplying. Order matters!",
+  "next": "Multiplying polynomials",
+  "script": [
+    {
+      "section": "title",
+      "text": "Hi! Welcome back. Today we are solving a combined operation with real numbers."
+    },
+    {
+      "section": "context",
+      "text": "The secret is the order: first parentheses, then powers and roots, then multiplication and division, and finally addition and subtraction. The problem: twelve, minus three times, four minus six, plus eight divided by two."
+    },
+    {
+      "section": "step 1",
+      "text": "Step one. The parentheses: four minus six is negative two."
+    },
+    {
+      "section": "step 2",
+      "text": "Step two. Three times negative two is negative six, and eight divided by two is four."
+    },
+    {
+      "section": "step 3",
+      "text": "Step three. Careful with the signs: minus a negative is a plus. We get twelve plus six plus four."
+    },
+    {
+      "section": "step 4",
+      "text": "Step four. We add: the result is twenty-two."
+    },
+    {
+      "section": "result",
+      "text": "Watch out: if you add before you multiply, you get a different answer. Order matters."
+    },
+    {
+      "section": "end",
+      "text": "If this helped, like and subscribe. See you next time!"
+    }
+  ]
+}

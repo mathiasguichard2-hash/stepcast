@@ -1,0 +1,108 @@
+{
+  "brand": {
+    "name": "Mate",
+    "accent_name": "sin Miedo",
+    "icon": "x^2",
+    "tagline": "Paso a paso y sin prisa"
+  },
+  "label": "Video 5 de 9",
+  "title": "Aplicación de un producto notable",
+  "short": "Cuadrado de un binomio",
+  "board_labels": {
+    "problem": "PROBLEMA",
+    "rule": "REGLA",
+    "step": "Paso",
+    "result": "RESULTADO",
+    "note": "¡OJO!"
+  },
+  "end_text": {
+    "thanks": "¡Gracias por ver!",
+    "subscribe": "SUSCRÍBETE",
+    "next": "PRÓXIMO VIDEO"
+  },
+  "problem": "(3x+5)^2",
+  "rules": [
+    "Cuadrado de un binomio:",
+    "$(a+b)^2=a^2+2ab+b^2$"
+  ],
+  "steps": [
+    {
+      "label": "Identificamos las partes",
+      "lines": [
+        "a=3x\\qquad b=5"
+      ]
+    },
+    {
+      "label": "El primero al cuadrado",
+      "lines": [
+        "a^2=(3x)^2=9x^2"
+      ]
+    },
+    {
+      "label": "El doble del primero por el segundo",
+      "lines": [
+        "2ab=2(3x)(5)=30x"
+      ]
+    },
+    {
+      "label": "El segundo al cuadrado",
+      "lines": [
+        "b^2=5^2=25"
+      ]
+    }
+  ],
+  "result": "9x^2+30x+25",
+  "extra": {
+    "kind": "error",
+    "label": "Error común",
+    "lines": [
+      {
+        "tex": "(3x+5)^2\\neq 9x^2+25",
+        "mark": "no"
+      },
+      {
+        "tex": "x=1:\\ 8^2=64\\quad 9+30+25=64",
+        "mark": "ok"
+      }
+    ]
+  },
+  "next": "Factorización",
+  "script": [
+    {
+      "section": "title",
+      "text": "¡Hola, hola! Hoy aplicamos un producto notable: el cuadrado de un binomio."
+    },
+    {
+      "section": "context",
+      "text": "La fórmula: el primero al cuadrado, más el doble del primero por el segundo, más el segundo al cuadrado. El problema: tres equis más cinco, al cuadrado."
+    },
+    {
+      "section": "step 1",
+      "text": "Paso uno. El primero es tres equis, y el segundo es cinco."
+    },
+    {
+      "section": "step 2",
+      "text": "Paso dos. Tres equis al cuadrado: nueve equis al cuadrado."
+    },
+    {
+      "section": "step 3",
+      "text": "Paso tres. Dos por tres equis por cinco: treinta equis."
+    },
+    {
+      "section": "step 4",
+      "text": "Paso cuatro. Cinco al cuadrado: veinticinco."
+    },
+    {
+      "section": "result",
+      "text": "Resultado: nueve equis al cuadrado, más treinta equis, más veinticinco."
+    },
+    {
+      "section": "extra",
+      "text": "Error común: olvidar el término del medio. Compruébalo con equis igual a uno: ambos lados dan sesenta y cuatro."
+    },
+    {
+      "section": "end",
+      "text": "Suscríbete para el siguiente video: factorización. ¡Chao!"
+    }
+  ]
+}
